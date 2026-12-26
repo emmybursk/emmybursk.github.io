@@ -110,6 +110,27 @@
                 .research-text p {
                     line-height: 1.6;
                 }
+                /* Place research images below their descriptions */
+                .research-project {
+                    grid-template-columns: minmax(0, 1fr);
+                    gap: 25px;
+                }
+                
+                .research-text {
+                    order: 1;
+                }
+                
+                .research-figure {
+                    order: 2;
+                    width: 100%;
+                    max-width: 700px;
+                    margin: 0 auto;
+                }
+                
+                /* Keep the reconstruction figure full-width */
+                .research-project.wide .research-figure {
+                    max-width: 100%;
+                }
             }
 
         </style>
